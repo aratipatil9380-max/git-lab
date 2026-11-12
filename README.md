@@ -36,12 +36,5 @@ Git/
 └── README.md
 ```
 
-## Author
-**Arati Patil**  
-B.Tech – Computer Science and Business Systems (CSBS)  
-VTU
-
----
-
 *This repository is maintained for academic learning and practical implementation of Git and GitLab concepts.*
 
