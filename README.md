@@ -36,5 +36,5 @@ Git/
 └── README.md
 ```
 
-*This repository is maintained for academic learning and practical implementation of Git and GitLab concepts.*
+*This repository is maintained for academic learning and practical implementation of Git and GitLab concepts.
 
